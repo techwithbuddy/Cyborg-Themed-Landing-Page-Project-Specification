@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A futuristic cyborg-themed landing page with neon lighting, glassmorphism panels, and responsive motion-driven UI."
+    />
+    <title>Cyborg Nexus | Future Intelligence Interface</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-loader" id="page-loader" aria-hidden="true">
+      <div class="page-loader__core"></div>
+      <p>Booting Cyborg Nexus</p>
+    </div>
+
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-orb orb-cyan" aria-hidden="true"></div>
+    <div class="bg-orb orb-purple" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Cyborg Nexus home">
+        <span class="brand-mark">CYBORG</span>
+        <span class="brand-copy">
+          <strong>Cyborg Nexus</strong>
+          <small>Neural Systems</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#technology">Technology</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#signal">Get Started</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section reveal">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="hero-grid"></div>
+          <div class="hero-gradient"></div>
+          <div class="hero-particles">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">AI • Robotics • Holograms</p>
+          <h1>Welcome to the Future of AI</h1>
+          <p class="typing-line" aria-live="polite">
+            <span id="typing-text"></span><span class="typing-caret" aria-hidden="true"></span>
+          </p>
+          <p class="lead">
+            Explore a futuristic platform where artificial intelligence, machine augmentation, and holographic systems
+            merge into one immersive cybernetic experience.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#features">Explore</a>
+            <a class="button button-secondary" href="#technology">Learn More</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cyber-illustration glass-panel">
+            <div class="cyber-illustration__halo"></div>
+            <div class="cyber-head">
+              <div class="cyber-eye cyber-eye--left"></div>
+              <div class="cyber-eye cyber-eye--right"></div>
+              <div class="cyber-crown"></div>
+            </div>
+            <div class="cyber-torso"></div>
+            <div class="cyber-arm cyber-arm--left"></div>
+            <div class="cyber-arm cyber-arm--right"></div>
+            <div class="cyber-leg cyber-leg--left"></div>
+            <div class="cyber-leg cyber-leg--right"></div>
+            <div class="cyber-core-pulse"></div>
+            <div class="cyber-caption">
+              <span>Cybernetic Frame</span>
+              <strong>FLOATING</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Feature set</p>
+          <h2>Built for command centers, machine intelligence, and next-gen product launches.</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card glass-panel">
+            <span class="feature-icon">⌬</span>
+            <span class="card-index">01</span>
+            <h3>Neural Interface</h3>
+            <p>Experience a responsive control surface that translates complex data into intuitive cybernetic signals.</p>
+          </article>
+          <article class="card glass-panel">
+            <span class="feature-icon">◈</span>
+            <span class="card-index">02</span>
+            <h3>AI Assistant</h3>
+            <p>Deploy an intelligent guide that adapts in real time to user intent, context, and mission priorities.</p>
+          </article>
+          <article class="card glass-panel">
+            <span class="feature-icon">⟡</span>
+            <span class="card-index">03</span>
+            <h3>Smart Security</h3>
+            <p>Layered authentication and threat detection help secure high-value systems with precision and speed.</p>
+          </article>
+          <article class="card glass-panel">
+            <span class="feature-icon">⬡</span>
+            <span class="card-index">04</span>
+            <h3>Quantum Processing</h3>
+            <p>Fast, parallel computation unlocks advanced decision-making for demanding future-facing workflows.</p>
+          </article>
+          <article class="card glass-panel">
+            <span class="feature-icon">⚡</span>
+            <span class="card-index">05</span>
+            <h3>Cyber Defense</h3>
+            <p>Neon defense grids and predictive monitoring keep the interface protected against evolving risks.</p>
+          </article>
+          <article class="card glass-panel">
+            <span class="feature-icon">⟠</span>
+            <span class="card-index">06</span>
+            <h3>Machine Learning</h3>
+            <p>Adaptive models continuously refine output, creating a smarter and more personalized experience.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal split-layout">
+        <div class="about-visual glass-panel" aria-hidden="true">
+          <div class="about-visual__frame">
+            <div class="about-bust"></div>
+            <div class="about-orbit about-orbit--one"></div>
+            <div class="about-orbit about-orbit--two"></div>
+            <div class="about-scanlines"></div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="section-heading">
+            <p class="eyebrow">About</p>
+            <h2>Engineered for a future where intelligence and design move as one.</h2>
+          </div>
+
+          <div class="about-cards">
+            <article class="system-panel glass-panel reveal">
+              <p class="eyebrow">AI Integration</p>
+              <p>
+                Adaptive systems connect data, behavior, and interaction so the interface reacts like an intelligent
+                control surface.
+              </p>
+            </article>
+            <article class="system-panel glass-panel reveal">
+              <p class="eyebrow">Robotics</p>
+              <p>
+                Mechanical forms, telemetry, and synthetic structure create a visual language inspired by advanced
+                machine design.
+              </p>
+            </article>
+            <article class="system-panel glass-panel reveal">
+              <p class="eyebrow">Human Enhancement</p>
+              <p>
+                The experience suggests augmentation, performance, and precision through layered glowing interface
+                elements.
+              </p>
+            </article>
+            <article class="system-panel glass-panel reveal">
+              <p class="eyebrow">Neural Networks</p>
+              <p>
+                Connected nodes, streams, and data pulses reinforce the feeling of a living, distributed intelligence.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="technology" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Technology</p>
+          <h2>Transparent systems, adaptive motion, and glow-driven UI logic.</h2>
+        </div>
+
+        <div class="badge-grid">
+          <span class="tech-badge glass-panel">HTML</span>
+          <span class="tech-badge glass-panel">CSS</span>
+          <span class="tech-badge glass-panel">JavaScript</span>
+          <span class="tech-badge glass-panel">AI</span>
+          <span class="tech-badge glass-panel">Machine Learning</span>
+          <span class="tech-badge glass-panel">Cloud</span>
+          <span class="tech-badge glass-panel">Cyber Security</span>
+        </div>
+      </section>
+
+      <section id="statistics" class="section reveal">
+        <div class="section-heading section-heading--center">
+          <p class="eyebrow">Statistics</p>
+          <h2>Real-time performance indicators for the cyborg network.</h2>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card glass-panel">
+            <strong data-counter="250" data-counter-suffix="+">0+</strong>
+            <span>Projects</span>
+          </article>
+          <article class="stat-card glass-panel">
+            <strong data-counter="100" data-counter-suffix="K+">0K+</strong>
+            <span>Users</span>
+          </article>
+          <article class="stat-card glass-panel">
+            <strong data-counter="99.9" data-counter-suffix="%">0%</strong>
+            <span>Accuracy</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section">
+        <div class="section-heading section-heading--center">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Trusted by operators building the next wave of cybernetic experiences.</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card glass-panel reveal">
+            <div class="testimonial-avatar">AR</div>
+            <div class="testimonial-copy">
+              <h3>Ari Nova</h3>
+              <p class="testimonial-role">Chief Systems Architect</p>
+              <p>
+                The interface feels engineered, not decorated. Every layer has purpose, and the motion makes it feel
+                like a living command center.
+              </p>
+            </div>
+          </article>
+
+          <article class="testimonial-card glass-panel reveal">
+            <div class="testimonial-avatar">LY</div>
+            <div class="testimonial-copy">
+              <h3>Lena Voss</h3>
+              <p class="testimonial-role">AI Product Designer</p>
+              <p>
+                The cyberpunk aesthetic is sharp, but it stays readable and elegant. The balance between glow and
+                clarity is exactly right.
+              </p>
+            </div>
+          </article>
+
+          <article class="testimonial-card glass-panel reveal">
+            <div class="testimonial-avatar">MK</div>
+            <div class="testimonial-copy">
+              <h3>Marek Khan</h3>
+              <p class="testimonial-role">Robotics Engineer</p>
+              <p>
+                The glass cards and floating effects create a believable futuristic product story without relying on
+                stock imagery.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="systems" class="section reveal split-layout">
+        <div class="system-panel glass-panel">
+          <p class="eyebrow">Systems</p>
+          <h2>Precision architecture with neon readability on every screen size.</h2>
+          <p>
+            The layout scales from compact phones to wide displays, preserving strong hierarchy, luminous accents, and
+            tactile glass surfaces.
+          </p>
+          <ul class="system-list">
+            <li>Responsive grid and fluid spacing</li>
+            <li>Animated glow and scan-line atmosphere</li>
+            <li>Accessible navigation and high-contrast text</li>
+          </ul>
+        </div>
+
+        <div class="status-stack">
+          <article class="status-card glass-panel">
+            <span>Neural load</span>
+            <strong>78%</strong>
+            <div class="status-bar"><i style="--fill: 78%"></i></div>
+          </article>
+          <article class="status-card glass-panel">
+            <span>Hologram clarity</span>
+            <strong>92%</strong>
+            <div class="status-bar"><i style="--fill: 92%"></i></div>
+          </article>
+          <article class="status-card glass-panel">
+            <span>Cyber sync</span>
+            <strong>100%</strong>
+            <div class="status-bar"><i style="--fill: 100%"></i></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="signal" class="section cta reveal">
+        <div class="cta-panel glass-panel">
+          <p class="eyebrow">Signal ready</p>
+          <h2>Deploy the interface. Ignite the neon. Start the future.</h2>
+          <p>
+            A dramatic, product-ready landing page with cyberpunk styling, modular sections, and lightweight JavaScript
+            interactions.
+          </p>
+          <a class="button button-primary" href="#home">Return to top</a>
+        </div>
+      </section>
+
+      <section id="contact" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Ready to activate the next interface?</h2>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-panel glass-panel">
+            <p class="contact-panel__eyebrow">Send a transmission</p>
+            <h3>Start the signal with a brief message.</h3>
+            <p>
+              Drop your name, email, and a quick message. The form validates input instantly before submission.
+            </p>
+            <div class="contact-pulse" aria-hidden="true"></div>
+          </div>
+
+          <form class="contact-form glass-panel" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required />
+              <small class="form-error" data-error-for="name"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required />
+              <small class="form-error" data-error-for="email"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell us about your project" required></textarea>
+              <small class="form-error" data-error-for="message"></small>
+            </div>
+
+            <button class="button button-primary contact-submit" type="submit">Submit Signal</button>
+            <p class="form-status" id="contact-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+      ↑
+    </button>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <a class="footer-brand" href="#home" aria-label="Cyborg Nexus home">
+          <span class="footer-brand__mark">CYBORG</span>
+          <span class="footer-brand__text">
+            <strong>Cyborg Nexus</strong>
+            <small>Future Interface</small>
+          </span>
+        </a>
+
+        <nav class="footer-links" aria-label="Quick links">
+          <a href="#about">About</a>
+          <a href="#features">Features</a>
+          <a href="#technology">Technology</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-social" aria-label="Social links">
+          <a href="#home" aria-label="X">X</a>
+          <a href="#home" aria-label="Instagram">IG</a>
+          <a href="#home" aria-label="LinkedIn">IN</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Cyborg Nexus. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
